@@ -1,6 +1,6 @@
-# alfinputra.github.io
+# cv-website
 
-This is the source for my academic CV website at **https://alfinputra.github.io**.
+This is the source for my academic CV website at **https://alfinputra23.github.io/cv-website/**.
 
 It's a single-page hand-built site (HTML + CSS + a tiny bit of JS) — no Jekyll, no build step, no dependencies. You just push the files, GitHub Pages serves them.
 
